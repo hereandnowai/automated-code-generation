@@ -1,0 +1,6 @@
+{
+  "name": "Automated code generation",
+  "description": "An AI-powered tutor and code generator for HDL (Verilog and VHDL), helping beginners learn from scratch and generate synthesis-ready code. This app provides interactive learning paths, guided code generation, and is designed for ease of use.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
